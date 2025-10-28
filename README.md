@@ -1,6 +1,6 @@
 # pr-export
 
-A simple shell script I vibe-coded that exports a GitHub Pull Request into a single Markdown file that’s easy to drop into an LLM for review.
+A simple shell script I vibe-coded that exports a GitHub Pull Request into a single Markdown file that’s easy to drop into an LLM for review (OR refactor).
 
 What it includes:
 
